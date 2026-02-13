@@ -1,0 +1,355 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #0b1c2d;
+    color: #ffffff;
+    scroll-behavior: smooth;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 60px;
+    background: #071524;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+nav a {
+    color: white;
+    margin-left: 30px;
+    text-decoration: none;
+    position: relative;
+    transition: 0.3s;
+}
+
+nav a::after {
+    content: "";
+    position: absolute;
+    width: 0%;
+    height: 2px;
+    left: 0;
+    bottom: -5px;
+    background: white;
+    transition: 0.3s;
+}
+
+nav a:hover::after {
+    width: 100%;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 120px 20px;
+    background: linear-gradient(135deg, #0b1c2d, #123456);
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.profile-pic {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid white;
+    margin-bottom: 25px;
+    transition: 0.4s;
+}
+
+.profile-pic:hover {
+    transform: scale(1.08);
+    box-shadow: 0 15px 35px rgba(255,255,255,0.3);
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #d6eaff;
+    margin-bottom: 30px;
+}
+
+/* BUTTONS */
+.btn {
+    padding: 14px 28px;
+    margin: 10px;
+    background: white;
+    color: #0b1c2d;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    background: #d6eaff;
+}
+
+.secondary {
+    background: transparent;
+    border: 2px solid white;
+    color: white;
+}
+
+.secondary:hover {
+    background: white;
+    color: #0b1c2d;
+}
+
+/* SECTIONS */
+.section {
+    padding: 80px 60px;
+}
+
+.dark {
+    background: #071524;
+}
+
+.section h2 {
+    margin-bottom: 25px;
+    border-left: 5px solid white;
+    padding-left: 10px;
+}
+
+/* CARDS */
+.card {
+    background: #10273f;
+    padding: 25px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(255,255,255,0.15);
+}
+
+/* SKILLS */
+.skills span {
+    display: inline-block;
+    background: #173b5c;
+    padding: 10px 18px;
+    margin: 8px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.skills span:hover {
+    background: white;
+    color: #0b1c2d;
+    transform: scale(1.1);
+}
+
+/* PROJECT LINKS */
+.project-link {
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: white;
+    color: #0b1c2d;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.project-link:hover {
+    background: #cce6ff;
+    transform: translateY(-3px);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #071524;
+}
+
+/* SCROLL ANIMATION */
+.reveal {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ================= RESPONSIVE DESIGN ================= */
+
+/* Tablets */
+@media (max-width: 1024px) {
+
+    header {
+        padding: 20px 30px;
+    }
+
+    .section {
+        padding: 60px 30px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .profile-pic {
+        width: 150px;
+        height: 150px;
+    }
+}
+
+/* Mobile Devices */
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 10px;
+    }
+
+    .hero {
+        padding: 80px 20px;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    .section {
+        padding: 50px 20px;
+    }
+
+    .profile-pic {
+        width: 130px;
+        height: 130px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .skills span {
+        font-size: 12px;
+        padding: 8px 14px;
+    }
+
+    footer {
+        font-size: 12px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+
+    .hero h1 {
+        font-size: 22px;
+    }
+
+    .hero-buttons .btn {
+        display: block;
+        margin: 10px auto;
+        width: 80%;
+        text-align: center;
+    }
+
+    nav a {
+        display: block;
+        margin: 8px 0;
+    }
+}
+
+/* ================= VIDEO MODAL FIX ================= */
+
+.modal {
+    display: none;              /* IMPORTANT */
+    position: fixed;
+    z-index: 9999;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.85);
+    justify-content: center;
+    align-items: center;
+}
+
+
+.modal-content {
+    position: relative;
+    width: 80%;
+    max-width: 800px;
+    background: #0b1c2d;
+    padding: 20px;
+    border-radius: 10px;
+    animation: zoomIn 0.3s ease;
+}
+
+.modal-content video {
+    width: 100%;
+    border-radius: 8px;
+}
+
+/* FIXED CLOSE BUTTON */
+.close-btn {
+    position: absolute;
+    top: -15px;
+    right: -15px;
+    background: white;
+    color: #0b1c2d;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 35px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 10000;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+.close-btn:hover {
+    background: #cce6ff;
+}
+
+@keyframes zoomIn {
+    from { transform: scale(0.8); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+}
+

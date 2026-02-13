@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Sai Bala Murali | Full Stack Developer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Sai Bala Murali Thota</div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <img src="Murali_pic.png" alt="Sai Bala Murali " class="profile-pic">
+
+            <h1>Full Stack Developer (Python)</h1>
+            <p>Building scalable web applications using FastAPI & PostgreSQL</p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="btn">View Projects</a>
+                <a href="Murali_resume_up.pdf" class="btn secondary" download>Download Resume</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="section reveal">
+        <h2>About Me</h2>
+        <p>
+            Full Stack Developer with hands-on experience building scalable REST APIs using
+            FastAPI and Python, and integrating them with responsive frontend applications
+            using HTML, CSS, and JavaScript. Experienced in database management with
+            PostgreSQL, SQL, and SQLAlchemy.
+            <br>
+            <br>
+            Strong foundation in programming with Python, Java, C, and C++. Worked with
+            data science libraries including NumPy, Pandas, and Matplotlib, and developed
+            a stock prediction model using LSTM (Keras).
+            <br>
+            <br>
+            Knowledgeable in cybersecurity and networking fundamentals, with exposure to
+            embedded systems and PCB design during academic projects. Focused on writing
+            clean, efficient, and production-ready code.
+        </p>
+
+
+        <div class="skills">
+            <span>Python</span>
+            <span>FastAPI</span>
+            <span>PostgreSQL</span>
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+            <span>SQLAlchemy</span>
+        </div>
+    </section>
+
+    <section id="experience" class="section dark reveal">
+        <h2>Experience</h2>
+        <div class="card">
+            <h3>Full Stack Python Developer Intern</h3>
+            <p class="company">Arohak Technologies Pvt Ltd</p>
+            <ul>
+                <li>Developed REST APIs using FastAPI</li>
+                <li>Integrated PostgreSQL with SQLAlchemy</li>
+                <li>Built responsive frontend interfaces</li>
+                <li>Implemented validation and structured API responses</li>
+                <li>Optimized backend performance</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="projects" class="section reveal">
+        <h2>Projects</h2>
+
+        <div class="card">
+            <h3>Stock Price Prediction (LSTM)</h3>
+            <p>Machine learning model built using Python and Keras to predict stock prices.</p>
+
+            <button class="project-link" onclick="openVideo('stock_price.mp4')">Watch Demo</button>
+
+        </div>
+
+        <div class="card">
+            <h3>Weather App</h3>
+            <p>Java-based weather application integrated with OpenWeather API.</p>
+            <button class="project-link" onclick="openVideo('stock.mp4')">Watch Demo</button>
+        </div>
+
+        <div class="card">
+            <h3>Hotel Booking Website</h3>
+            <p>Responsive web application built using HTML, CSS, and JavaScript.</p>
+            <button class="project-link" onclick="openVideo('stock.mp4')">Watch Demo</button>
+        </div>
+
+    </section>
+
+    <section id="contact" class="section dark reveal">
+        <h2>Contact</h2>
+        <a href="mailto:thotamurali222@gmail.com" calss="mail.link" target="_blank"><p>Email: thotamurali222@gmail.com</p></a>
+        <p>Phone: 9346888619</p>
+    </section>
+
+    <footer>
+        <p>© 2024 Sai Bala Murali | All Rights Reserved</p>
+    </footer>
+
+    <!-- Video Modal -->
+    <div id="videoModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeVideo()">&times;</span>
+            <video id="projectVideo" controls></video>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
